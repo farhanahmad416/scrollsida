@@ -1,0 +1,66 @@
+body{
+    background-color:black;
+}
+
+.box1{
+    text-align:right;
+    padding:20px;
+}
+
+a{
+    border:darkred solid 2px;
+    border-radius:10px;
+    padding:10px;
+    background-color:white;
+    text-decoration:none;
+    color:darkred;
+    font-weight:bold;
+}
+
+a:hover{
+    background-color:darkred;
+    color:white;
+}
+
+.box2{
+    background-color:white;
+    text-align:center;
+    padding:100px;
+    border-radius:20px;
+}
+
+.box2 img{
+    width:500px;
+    border-radius:20px;
+}
+
+.box3{
+    background-color:white;
+    border:darkred solid 10px;
+    text-align:center;
+    padding:100px;
+    border-radius:20px;
+}
+
+.box3 img{
+    width:500px;
+    border-radius:20px;
+}
+
+.box4{
+    background-color:white;
+    text-align:center;
+    padding:100px;
+    border-radius:20px;
+}
+
+.box4 img{
+    width:500px;
+    border-radius:20px;
+}
+
+footer{
+    background-color:white;
+    text-align:center;
+    padding:20px;
+}
